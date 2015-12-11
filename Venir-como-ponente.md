@@ -1,4 +1,3 @@
-###Venir como ponente
 Si crees que controlas de algún tema que puede encajar en el proyecto no dudes en contactarnos a través de nuestro email [info@gpul.org](info@gpul.org) o cualquiera de nuestras redes sociales, estaremos encantados de contar contigo ;)
 
 Por supuesto, a nuestros ponentes siempre les tratamos a cuerpo de rey por lo que **del desplazamiento, alojamiento y/o comidas nos encargamos nosotros**, solo acuérdate de comentarnos qué gastos quieres que te sufraguemos!
