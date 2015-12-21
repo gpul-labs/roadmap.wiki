@@ -9,14 +9,14 @@ Por certo, non te asustes porque sexan moitas tarefas, en todas as actividades i
 ### Pre-evento
 - Suscribirse na [lista de organización](http://lists.gpul.org/cgi-bin/mailman/listinfo/organizacion) xa que é o lugar de comunicación central entre os voluntarios.
 - Avisar os poñentes que non poden usar cousas **privativas** (Sistemas operativos por exemplo) e que a documentación que utilicen ten que ser publicada con unha **licenza libre**.
-- Xestionar aloxamento e transporte do ponente. Antes de realizar algún gasto, preguntar la lista de organización para confirmar cómo hay que facer ese gasto (temas de xustificación de gastos e tal).
-- Comprobar que vale a hora e a aula reservada. En caso contrario, enviar un email a lista de organización para reservar outra.
+- Xestionar aloxamento e transporte do ponente. Antes de realizar algún gasto, preguntar na lista de organización para confirmar cómo hay que facer ese gasto (temas de xustificación de gastos e tal).
+- Comprobar que vale a hora e a aula reservada. En caso contrario, enviar un email á lista de organización para reservar outra.
 - Facer cartel correspondente utilizando o modelo publicado [máis abaixo](#cartel).
 - Enviar o cartel a lista de organización para poder envialo a imprimir. Recoller os cartéis na reprografía da FIC e pegalos pola facultade.
 - Publicitar a actividade seguindo o [protocolo de difusión de GPUL](https://pad.gpul.org/p/labs-difusion) (pídenos os datos de acceso pola lista de correo)
 
 ### Durante o evento
-- Estar 15 minutos antes na aula para abrila, comprobar que hay proxecto e equipo (en caso de que non o haxa ou a aula esté pechada, preguntar en conserxería).
+- Estar 15 minutos antes na aula para abrila, comprobar que hay proxector e equipo (en caso de que non o haxa ou a aula esté pechada, preguntar en conserxería).
 - Preparar a cámara e comezar a grabar.
 - Recibir ao poñente e presentalo.
 - Durante a actividade hay que preparar cousas para o descanso (bebidas e picoteos varios)
