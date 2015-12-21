@@ -1,37 +1,37 @@
-Se desexas colaborar organizando unha charla, aquí tes toda a información que precisas para facelo!!
+Si deseas colaborar organizando una charla, aquí tienes toda la información que necesitas para hacerlo!!
 
-O primeiro é **abrir unha nova [Issue](https://github.com/gpul-org/labs-roadmap/issues), empezando o título con [Proposta de actividade]** e unha descrición da actividade que propós, quén vai ser o ponente e cales son as datas e o horario que mellor vos encaixa.
+Lo primero es **abrir una nueva [Issue](https://github.com/gpul-org/labs-roadmap/issues), empezando el título con [Propuesta de actividad]** y una descripción de la actividad que propones, quién va a ser el ponente y cuales son las fechas y el horario que mejor os encaja.
 
-Unha vez se confirme a actividade entre o grupo de voluntarios, as tarefas a realizar son as seguintes:
+Una vez se confirme la actividad entre el grupo de voluntarios, las tareas a realizar son las siguientes:
 
-Por certo, non te asustes porque sexan moitas tarefas, en todas as actividades imos ter un **mínimo de 1 ou 2 voluntarios botándoche unha man** ;) 
+Por cierto, no te asustes porque sean muchas tareas ya que en todas las actividades vamos a tener un **mínimo de 1 o 2 voluntarios echándote una mano** ;) 
 
 ### Pre-evento
-- Suscribirse na [lista de organización](http://lists.gpul.org/cgi-bin/mailman/listinfo/organizacion) xa que é o lugar de comunicación central entre os voluntarios.
-- Avisar os poñentes que non poden usar cousas **privativas** (Sistemas operativos por exemplo) e que a documentación que utilicen ten que ser publicada con unha **licenza libre**.
-- Xestionar aloxamento e transporte do ponente. Antes de realizar algún gasto, preguntar na lista de organización para confirmar cómo hay que facer ese gasto (temas de xustificación de gastos e tal).
-- Comprobar que vale a hora e a aula reservada. En caso contrario, enviar un email á lista de organización para reservar outra.
-- Facer cartel correspondente utilizando o modelo publicado [máis abaixo](#cartel).
-- Enviar o cartel a lista de organización para poder envialo a imprimir. Recoller os cartéis na reprografía da FIC e pegalos pola facultade.
-- Publicitar a actividade seguindo o [protocolo de difusión de GPUL](https://pad.gpul.org/p/labs-difusion) (pídenos os datos de acceso pola lista de correo)
+- Suscribirse en la [lista de organización](http://lists.gpul.org/cgi-bin/mailman/listinfo/organizacion) ya que es el lugar de comunicación central entre los voluntarios.
+- Avisar a los ponentes que no pueden usar cosas **privativas** (Sistemas operativos por ejemplo) y que la documentación que utilicen tiene que ser publicada con una **licencia libre**.
+- Gestionar alojamiento y transporte del ponente. Antes de realizar algún gasto, preguntar en la lista de organización para confirmar cómo hay que hacer dicho gasto (temas de justificación de gastos).
+- Comprobar que vale la hora y el aula reservada. En caso contrario, enviar un email a la lista de organización para reservar otra.
+- Hacer cartel correspondiente utilizando el modelo publicado [más abajo](#cartel).
+- Enviar el cartel a la lista de organización para poder enviarlo a imprimir. Recoger los carteles en la reprografía de la FIC y pegarlos por la facultad.
+- Publicitar la actividad siguiendo el [protocolo de difusión de GPUL](https://pad.gpul.org/p/labs-difusion) (pídenos los datos de acceso por la lista de correo)
 
-### Durante o evento
-- Estar 15 minutos antes na aula para abrila, comprobar que hay proxector e equipo (en caso de que non o haxa ou a aula esté pechada, preguntar en conserxería).
-- Preparar a cámara e comezar a grabar.
-- Recibir ao poñente e presentalo.
-- Durante a actividade hay que preparar cousas para o descanso (bebidas e picoteos varios)
-- Pedirlle documentación aos poñentes (levar un pendrive para que a copien ahí todo o que traigan)
-- Unha vez rematada a actividade, darlle un pequeno presente aos poñentes que xa estará preparado.
+### Durante el evento
+- Estar 15 minutos antes en el aula para abrila, comprobar que hay proyector y equipo (en caso de que no lo haya o el aula esté cerrada, preguntar en conserjería).
+- Preparar la cámara y empezar a grabar.
+- Recibir al ponente y presentarlo.
+- Durante la actividad hay que preparar cosas para el descanso (bebidas y picoteos varios)
+- Pedirle documentación a los ponentes (llevar un pendrive para que copien ahí todo lo que traigan)
+- Una vez terminada la actividad, darle un pequeño presente a los ponentes que ya estará preparado.
 
 ### Post-evento
-- Rematar a grabación e deixar a cámara enchufada ao ordenador do despacho de GPUL para que alguén o poida subir a archive.org
-- Publicar a documentación da charla na [páxina correspondente da wiki](https://github.com/gpul-org/labs-roadmap/wiki/Material-de-actividades)
-- Enlazar o video na [wiki](https://github.com/gpul-org/labs-roadmap/wiki/Material-de-actividades) unha vez se suba.
-- Avisar pola lista de organización que se subíu todo o material para publicitar a través das redes sociais
-- Escribir crónica do evento para o blog de GPUL (se hay tempo e ganas :P)
+- Terminar la grabación y dejar la cámara enchufada al ordenador del despacho de GPUL para que alguien lo pueda subir a archive.org
+- Publicar la documentación de la charla en la [página correspondiente de la wiki](https://github.com/gpul-org/labs-roadmap/wiki/Material-de-actividades)
+- Enlazar el video en la [wiki](https://github.com/gpul-org/labs-roadmap/wiki/Material-de-actividades) una vez se suba.
+- Avisar por la lista de organización que se subió todo el material para publicitar a través de las redes sociales
+- Escribir crónica del evento para el blog de GPUL (si hay tiempo y ganas :P)
 
 
-Para calquer dúbida envíanos un email a **organizacion@lists.gpul.org** ;)
+Para cualquier duda, envíanos un email a **organizacion@lists.gpul.org** ;)
 
 ### Cartel
-En breves subiremos o cartel modelo para retocar coa actividade de cada semana
+En breves subiremos el cartel modelo para retocar con la actividad de cada semana
