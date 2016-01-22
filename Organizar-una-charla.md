@@ -14,10 +14,12 @@ Por cierto, no te asustes porque sean muchas tareas ya que en todas las activida
 - Hacer cartel correspondiente utilizando el modelo publicado [más abajo](#cartel).
 - Enviar el cartel a la lista de organización para poder enviarlo a imprimir. Recoger los carteles en la reprografía de la FIC y pegarlos por la facultad.
 - Publicitar la actividad siguiendo el [protocolo de difusión de GPUL](https://pad.gpul.org/p/labs-difusion) (pídenos los datos de acceso por la lista de correo)
+- [Revisar la lista de inscritos](https://www.gpul.org/indico/categoryDisplay.py?categId=2), aceptarlos e imprimirla.
 
 ### Durante el evento
 - Estar 15 minutos antes en el aula para abrila, comprobar que hay proyector y equipo (en caso de que no lo haya o el aula esté cerrada, preguntar en conserjería).
 - Preparar la cámara y empezar a grabar.
+- Controlar el acceso con la [lista de inscritos](https://www.gpul.org/indico/categoryDisplay.py?categId=2)
 - Recibir al ponente y presentarlo.
 - Durante la actividad hay que preparar cosas para el descanso (bebidas y picoteos varios)
 - Pedirle documentación a los ponentes (llevar un pendrive para que copien ahí todo lo que traigan)
