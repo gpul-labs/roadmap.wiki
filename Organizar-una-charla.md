@@ -35,5 +35,25 @@ Por cierto, no te asustes porque sean muchas tareas ya que en todas las activida
 
 Para cualquier duda, envíanos un email a **organizacion@lists.gpul.org** ;)
 
-### Cartel
-En breves subiremos el cartel modelo para retocar con la actividad de cada semana
+### Carteles
+
+Son archivos vectoriales para abrir con [**Inkscape**](https://inkscape.org/es/) y muy sencillos de editar, si tenéis dudas preguntad por el Telegram.
+
+El tipo de letra es [Source Sans Pro](https://www.google.com/fonts/specimen/Source+Sans+Pro) pero tampoco pasa nada por cambiarlo ;)
+
+[**Cartel blanco**](https://github.com/gpul-labs/roadmap/raw/master/img/carteles/cartel-blanco.svg)
+(*boton derecho, "guardar como..."*)
+
+En la facultad tenemos varios carteles A2 y la idea es ir superponiendo estos carteles blancos encima de las actividades que se vayan realizando, así los A2 funcionan como puntos de información permanente.
+
+**Necesitas 5 copias para pegar en las siguientes localizaciones**
+
+- Planta 0 (Lab 0.5w y puerta del despacho de GPUL)
+- Planta 1 (junto a la escalera, en la columna)
+- Planta 2 (en el tablón, enfrente de las escaleras)
+- Planta 3 (en el tablón, enfrente de las escaleras)
+
+[**Cartel amarillo**](https://github.com/gpul-labs/roadmap/raw/master/img/carteles/cartel-amarillo.svg)
+(*boton derecho, "guardar como..."*)
+
+**Unas 8 copias para pegar por las zonas de las aulas y otras 2 para pegar en Caminos**
