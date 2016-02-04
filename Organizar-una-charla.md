@@ -1,6 +1,6 @@
 Si deseas colaborar organizando una charla, aquí tienes toda la información que necesitas para hacerlo!!
 
-Lo primero es **abrir una nueva [Issue](https://github.com/gpul-org/labs-roadmap/issues), empezando el título con [Propuesta de actividad]** y una descripción de la actividad que propones, quién va a ser el ponente y cuales son las fechas y el horario que mejor os encaja.
+Lo primero es **abrir una nueva [Issue](https://github.com/gpul-org/labs-roadmap/issues) con la etiqueta *propuesta de actividad** y una descripción de la actividad que propones, quién va a ser el ponente y cuales son las fechas y el horario que mejor os encaja.
 
 Una vez se confirme la actividad entre el grupo de voluntarios, las tareas a realizar son las siguientes:
 
