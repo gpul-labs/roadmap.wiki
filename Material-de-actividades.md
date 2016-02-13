@@ -1,6 +1,7 @@
 ###1 - Introducción a Python, Git y Github
-- Documentación
-- Vídeo
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_1)
+- [Slides](https://github.com/gpul-labs/roadmap/raw/master/charla_1/GLabs_1.pdf)
+- [Vídeo](https://archive.org/details/labs-charla1)
 
 ###2 - Programando una Raspberry
 - Documentación
