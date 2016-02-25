@@ -6,7 +6,7 @@
 ###2 - Programando una Raspberry
 - [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla-2)
 - [Slides](https://github.com/gpul-labs/roadmap/blob/master/charla-2/Presentation.odp?raw=true)
-- [Vídeo (work in progress)](https://archive.org/details/labs-charla_2)
+- [Vídeo](https://archive.org/details/labs-charla_2)
 
 ###3 - Git avanzado y code review
 - Documentación
