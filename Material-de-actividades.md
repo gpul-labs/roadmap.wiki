@@ -9,8 +9,9 @@
 - [Vídeo](https://archive.org/details/labs-charla_2)
 
 ###3 - Git avanzado y code review
-- Documentación
-- Vídeo
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_3)
+- [Slides](https://github.com/gpul-labs/roadmap/raw/master/charla_3/GLabs_3.pdf)
+- [Vídeo](https://archive.org/details/labs-charla-3)
 
 ###4 - Scrum/metodologías ágiles
 - Documentación
