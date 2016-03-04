@@ -4,8 +4,8 @@
 - [Vídeo](https://archive.org/details/labs-charla1)
 
 ###2 - Programando una Raspberry
-- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla-2)
-- [Slides](https://github.com/gpul-labs/roadmap/blob/master/charla-2/Presentation.odp?raw=true)
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_2)
+- [Slides](https://github.com/gpul-labs/roadmap/blob/master/charla_2/Presentation.odp?raw=true)
 - [Vídeo](https://archive.org/details/labs-charla_2)
 
 ###3 - Git avanzado y code review
