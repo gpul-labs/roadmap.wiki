@@ -14,8 +14,10 @@
 - [Vídeo](https://archive.org/details/labs-charla-3)
 
 ###4 - Scrum/metodologías ágiles
-- Documentación
-- Vídeo
+- Repositorio
+- Slides
+- [Vídeo](https://archive.org/details/labs-charla-4)
+
 
 ###5 - Django Framework
 - Documentación
