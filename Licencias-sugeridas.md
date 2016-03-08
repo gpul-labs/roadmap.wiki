@@ -1,4 +1,4 @@
-DISCLAIMER: Esto es una recomendación de cara a garantizar una mayor homogeneidad en las licencias, y para aquellos ponentes que no tengan claro porqué tomar una u otra licencia en tanto a sus semejanzas y diferencias. Permitimos cualquier licencia catalogada como de software libre aceptadas así por la Open Source Initiative y la Free Software Foundation.
+DISCLAIMER: Esto es una sugerencia no vinculante de cara a garantizar una mayor homogeneidad en las licencias, y para aquellos ponentes que no tengan claro porqué tomar una u otra licencia en tanto a sus semejanzas y diferencias. Permitimos cualquier licencia catalogada como de software libre aceptadas así por la Open Source Initiative y la Free Software Foundation.
 
 ## Licencia para documentación
 
