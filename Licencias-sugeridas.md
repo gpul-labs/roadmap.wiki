@@ -4,8 +4,8 @@ DISCLAIMER: Esto es una sugerencia no vinculante de cara a garantizar una mayor 
 
 Se recomienda la licencia: `Creative Commons Atribución-CompartirIgual 4.0 International ("CC BY-SA")` o bien la doble licencia
 
-  Licencia Creative Commons Atribución-CompartirIgual 4.0 International ("CC BY-SA"), y
-  Licencia de Documentación Libre de GNU ("GFDL") (sin versionar, sin secciones, textos de tapa o contratapa invariantes).
+> Licencia Creative Commons Atribución-CompartirIgual 4.0 International ("CC BY-SA"), y
+> Licencia de Documentación Libre de GNU ("GFDL") (sin versionar, sin secciones, textos de tapa o contratapa invariantes).
 
 Ten en cuenta que si deseas utilizar la GNU GFDL deberás de incluir el texto completo de la licencia en algún lugar de la obra.
 
