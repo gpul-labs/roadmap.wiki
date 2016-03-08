@@ -9,4 +9,4 @@ Ya que los **GPUL Labs** nacen con la finalidad principal de apoyar y difundir e
 - También nos gustaría que usases un *sistema operativo libre*.
 - La documentación y slides que tengas para la charla deben ser publicadas con una *[licencia libre](http://www.gnu.org/licenses/license-list.es.html#DocumentationLicenses)*, nosotros te sugerimos la [Creative Commons BY-SA](https://creativecommons.org/licenses/by-sa/4.0/) pero queda a tu libre elección ;)
 
-Para más recomendaciones de licencias, ver [nuestras recomendaciones](Licencias-recomendadas).
+Para más información sobre las licencias, mira [nuestras sugerencias](Licencias-sugeridas).
