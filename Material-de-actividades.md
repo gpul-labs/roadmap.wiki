@@ -20,7 +20,8 @@
 
 
 ###5 - Django Framework
-- Documentación
+- [Repositorio](https://github.com/Uxio0/django-gpul-raspberry)
+- [Slides](https://github.com/Uxio0/django-gpul-raspberry/blob/master/Django%20con%20Raspberries.pdf)
 - Vídeo
 
 ###6 - APIs REST
