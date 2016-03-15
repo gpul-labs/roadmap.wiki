@@ -22,12 +22,39 @@
 ###5 - Django Framework
 - [Repositorio](https://github.com/Uxio0/django-gpul-raspberry)
 - [Slides](https://github.com/Uxio0/django-gpul-raspberry/blob/master/Django%20con%20Raspberries.pdf)
-- Vídeo
+- [Vídeo](https://archive.org/details/labs-charla_5)
 
 ###6 - APIs REST
-- Documentación
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_6)
+- [Slides](https://github.com/gpul-labs/roadmap/raw/master/charla_6/public/doc/restful-apis-public.pdf)
 - Vídeo
 
-###7 - React JS
-- Documentación
+###7 - ES6, Babel e introducción a ReactJS
+- Repositorio
+- Slides
+- Vídeo
+
+###8 - Redux y ReactJS
+- Repositorio
+- Slides
+- Vídeo
+
+###9 - 1º Hackathon
+- Repositorio
+- Slides
+- Vídeo
+
+###10 - PyQGIS
+- Repositorio
+- Slides
+- Vídeo
+
+###11 - Docker
+- Repositorio
+- Slides
+- Vídeo
+
+###12 - 2º Hackathon
+- Repositorio
+- Slides
 - Vídeo
