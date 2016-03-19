@@ -14,8 +14,7 @@
 - [Vídeo](https://archive.org/details/labs-charla-3)
 
 ###4 - Scrum/metodologías ágiles
-- Repositorio
-- Slides
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_4)
 - [Vídeo](https://archive.org/details/labs-charla-4)
 
 
