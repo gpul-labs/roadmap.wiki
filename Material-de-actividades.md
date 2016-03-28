@@ -26,7 +26,7 @@
 ###6 - APIs REST
 - [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_6)
 - [Slides](https://github.com/gpul-labs/roadmap/raw/master/charla_6/public/doc/restful-apis-public.pdf)
-- Vídeo
+- [Vídeo](https://archive.org/details/labs-charla_6)
 
 ###7 - ES6, Babel e introducción a ReactJS
 - Repositorio
