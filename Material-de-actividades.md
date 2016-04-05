@@ -29,12 +29,12 @@
 - [Vídeo](https://archive.org/details/labs-charla_6)
 
 ###7 - ES6, Babel e introducción a ReactJS
-- Repositorio
-- Slides
-- Vídeo
+- [Repositorio](https://github.com/trabe-teaching/es6-babel-y-reactjs)
+- [Slides](http://trabe-teaching.github.io/es6-babel-y-reactjs/)
+- [Vídeo](https://archive.org/details/labs-charla_7)
 
 ###8 - Redux y ReactJS
-- Repositorio
+- [Repositorio](https://github.com/trabe-teaching/redux-y-reactjs)
 - Slides
 - Vídeo
 
