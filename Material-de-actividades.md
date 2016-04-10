@@ -35,8 +35,8 @@
 
 ###8 - Redux y ReactJS
 - [Repositorio](https://github.com/trabe-teaching/redux-y-reactjs)
-- Slides
-- Vídeo
+- [Slides](http://trabe-teaching.github.io/redux-y-reactjs/)
+- [Vídeo](https://archive.org/details/labs-charla_8)
 
 ###9 - 1º Hackathon
 - Repositorio
