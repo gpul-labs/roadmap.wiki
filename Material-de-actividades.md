@@ -44,9 +44,9 @@
 - Vídeo
 
 ###10 - PyQGIS
-- Repositorio
-- Slides
-- Vídeo
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_10)
+- [Slides](https://github.com/gpul-labs/roadmap/raw/master/charla_10/PyQGIS-GPULLab-Coru%C3%B1a-20160413.pdf)
+- [Vídeo](https://archive.org/details/labs-charla_8)
 
 ###11 - Docker
 - Repositorio
