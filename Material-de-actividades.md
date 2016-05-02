@@ -49,9 +49,10 @@
 - [Vídeo](https://archive.org/details/labs-charla_9)
 
 ###11 - Docker
-- Repositorio
-- Slides
-- Vídeo
+- [Repositorio](https://github.com/gpul-labs/roadmap/tree/master/charla_11)
+- [Slides teoría](https://github.com/gpul-labs/roadmap/raw/master/charla_11/pdf/containerizacion_con_docker.pdf)
+- [Slides práctica](https://github.com/gpul-labs/roadmap/raw/master/charla_11/pdf/docker_intro.pdf)
+- [Vídeo](https://archive.org/details/labs-charla_10)
 
 ###12 - 2º Hackathon
 - Repositorio
