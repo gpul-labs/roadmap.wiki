@@ -58,3 +58,8 @@
 - Repositorio
 - Slides
 - Vídeo
+
+###13 - CartoDB
+- Repositorio
+- Slides
+- [Vídeo](https://archive.org/details/labs-charla_11)
